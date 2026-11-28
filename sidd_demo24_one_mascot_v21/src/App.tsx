@@ -7,6 +7,7 @@ import GlobalDoodleFilter from './components/GlobalDoodleFilter';
 import FlyThroughPage from './components/FlyThroughPage';
 import { Routes, Route, useLocation, useNavigate } from 'react-router-dom';
 import FixedBackground from './components/FixedBackground';
+import { GlobalLiquidScroll } from './components/LiquidScroll';
 import CustomCursor from './components/CustomCursor';
 import Navbar from './components/Navbar';
 import StageMascot from './components/StageMascot';
@@ -16,7 +17,7 @@ import VerticalsSection from './components/VerticalsSection';
 import ProjectsSection from './components/ProjectsSection';
 import EventsSection from './components/EventsSection';
 import TeamSection from './components/TeamSection';
-import JoinSection from './components/JoinSection';
+// import JoinSection from './components/JoinSection';
 import FooterSection from './components/FooterSection';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -28,7 +29,7 @@ function HomePage({ onNavigate }: { onNavigate: (sectionId: string) => void }) {
       <AboutSection />
       <VerticalsSection onNavigate={onNavigate} />
       <EventsSection />
-      <JoinSection />
+      {/* <JoinSection /> */}
       <FooterSection />
     </main>
   );
@@ -97,7 +98,7 @@ function SiteApp() {
       const scrollY = window.scrollY;
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
       setScrollProgress(docHeight > 0 ? Math.min(1, Math.max(0, scrollY / docHeight)) : 0);
-      const sections = ['home', 'about', 'verticals', 'events', 'join'];
+      const sections = ['home', 'about', 'verticals', 'events'];
       const currentScroll = scrollY + window.innerHeight * 0.35;
       for (const id of sections) {
         const el = document.getElementById(id);
@@ -149,6 +150,7 @@ function SiteApp() {
     <div className="relative min-h-screen w-full bg-transparent text-[#E6EDF7] font-body selection:bg-[#67E8F9] selection:text-[#0B0A16]">
       <GlobalDoodleFilter />
       <FixedBackground />
+      <GlobalLiquidScroll />
       <CustomCursor />
       <StageMascot />
       <Navbar activeSection={activeSection} onNavigate={handleNavbarNavigate} />
