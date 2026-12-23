@@ -303,7 +303,7 @@ export default function TeamSection() {
         {/* Title banner sitting on the panel's top edge */}
         <div className="crew-banner">
           <h2 style={{ fontFamily: DISPLAY, fontWeight: 900, letterSpacing: '-0.02em', lineHeight: 1, fontSize: compact ? 34 : 56, margin: 0 }}>
-            THE CREW!
+            OUR STACK
           </h2>
         </div>
 

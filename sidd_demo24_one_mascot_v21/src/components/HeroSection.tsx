@@ -71,8 +71,8 @@ export default function HeroSection(_props: HeroSectionProps) {
             className="font-mono font-bold text-4xl min-[400px]:text-5xl sm:text-7xl md:text-8xl lg:text-[7rem] leading-none select-none text-[#F6EEDB] text-left whitespace-nowrap"
             style={{ width: '10ch', textShadow: '0 2px 28px rgba(5, 3, 8, 0.9)' }}
           >
-            <span aria-hidden="true" className="text-[#67E8F9]">
-              ${' '}
+            <span aria-hidden="true" className="text-[#67E8F9] mr-[0.22em]">
+              $
             </span>
             <span aria-hidden="true">
               {WORD.slice(0, typed)
